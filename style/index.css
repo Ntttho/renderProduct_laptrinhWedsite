@@ -1,0 +1,7 @@
+img {
+    object-fit: cover;
+}
+.container-Product {
+    width: 1400px !important;
+    height: auto;
+}
